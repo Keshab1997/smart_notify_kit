@@ -1,0 +1,23 @@
+name: smart_notify_kit
+description: >-
+  Drop-in local notifications, daily streak reminders, and job/task deadline
+  alerts for Flutter with Quiet Hours, friendly EN/Bangla permission pre-dialog,
+  ready-made ReminderSettingsTile, and FakeNotificationBackend for tests.
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_notify_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^18.0.1
+  shared_preferences: ^2.3.2
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
